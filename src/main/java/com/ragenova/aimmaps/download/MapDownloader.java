@@ -73,9 +73,16 @@ public final class MapDownloader {
             response.body().close();
             throw new IOException("Map download failed (HTTP " + response.statusCode() + ").");
         }
-        try (InputStream input = response.body()) {
-            long copied = Files.copy(input, target);
-            if (copied <= 0 || copied > MAX_ARCHIVE_BYTES) throw new IOException("Archive is empty or exceeds the 2 GiB download limit.");
+        try (InputStream input = response.body(); var output = Files.newOutputStream(target)) {
+            byte[] buffer = new byte[8192];
+            long copied = 0;
+            int read;
+            while ((read = input.read(buffer)) != -1) {
+                copied += read;
+                if (copied > MAX_ARCHIVE_BYTES) throw new IOException("Archive exceeds the 2 GiB download limit.");
+                output.write(buffer, 0, read);
+            }
+            if (copied == 0) throw new IOException("The downloaded archive is empty.");
         }
     }
 
