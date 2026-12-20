@@ -23,8 +23,8 @@ public abstract class SelectWorldScreenMixin {
     @Inject(method = "init", at = @At("TAIL"))
     private void maiAimMaps$addImportButton(CallbackInfo ci) {
         int buttonWidth = 180;
-        int x = (((Screen) (Object) this).width - buttonWidth) / 2;
-        int y = ((Screen) (Object) this).height - 28;
+        int x = (MinecraftClient.getInstance().getWindow().getScaledWidth() - buttonWidth) / 2;
+        int y = MinecraftClient.getInstance().getWindow().getScaledHeight() - 28;
         addDrawableChild(ButtonWidget.builder(Text.literal("Import Carpet Maps"), button -> {
             MinecraftClient client = MinecraftClient.getInstance();
             client.setScreen(new ImportScreen((Screen) (Object) this));
