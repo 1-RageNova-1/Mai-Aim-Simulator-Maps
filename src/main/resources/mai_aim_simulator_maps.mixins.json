@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "com.ragenova.aimmaps.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["SelectWorldScreenMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
