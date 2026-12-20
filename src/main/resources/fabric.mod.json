@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mai_aim_simulator_maps",
+  "version": "${version}",
+  "name": "Mai Aim Simulator Maps",
+  "description": "Browse and import community map archives from your own catalogue.",
+  "authors": ["1-RageNova-1"],
+  "contact": {
+    "homepage": "https://github.com/1-RageNova-1/Mai-Aim-Simulator-Maps",
+    "sources": "https://github.com/1-RageNova-1/Mai-Aim-Simulator-Maps"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.ragenova.aimmaps.AimMapsClient"]
+  },
+  "mixins": ["mai_aim_simulator_maps.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
