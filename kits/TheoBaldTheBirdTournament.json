@@ -1,0 +1,1084 @@
+{
+  "0": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:sharpness": 5,
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1,
+        "minecraft:knockback": 2
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpuZXRoZXJpdGVfc3dvcmQDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAWbWluZWNyYWZ0OmVuY2hhbnRtZW50cwMAEW1pbmVjcmFmdDptZW5kaW5nAAAAAQMAE21pbmVjcmFmdDpzaGFycG5lc3MAAAAFAwAUbWluZWNyYWZ0OnVuYnJlYWtpbmcAAAADAwATbWluZWNyYWZ0Omtub2NrYmFjawAAAAIAAAA\u003d"
+  },
+  "1": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:infinity": 1,
+        "minecraft:power": 5,
+        "minecraft:unbreaking": 3
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQADW1pbmVjcmFmdDpib3cDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAWbWluZWNyYWZ0OmVuY2hhbnRtZW50cwMAD21pbmVjcmFmdDpwb3dlcgAAAAUDABRtaW5lY3JhZnQ6dW5icmVha2luZwAAAAMDABJtaW5lY3JhZnQ6aW5maW5pdHkAAAABAAAA"
+  },
+  "2": {
+    "id": "minecraft:golden_apple",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDpnb2xkZW5fYXBwbGUDAAVjb3VudAAAAEAA"
+  },
+  "3": {
+    "id": "minecraft:rail",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQADm1pbmVjcmFmdDpyYWlsAwAFY291bnQAAABAAA\u003d\u003d"
+  },
+  "4": {
+    "id": "minecraft:tnt_minecart",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEA"
+  },
+  "5": {
+    "id": "minecraft:tnt_minecart",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEA"
+  },
+  "6": {
+    "id": "minecraft:tnt_minecart",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEA"
+  },
+  "7": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_swiftness"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGG1pbmVjcmFmdDpsb25nX3N3aWZ0bmVzcwAAAA\u003d\u003d"
+  },
+  "8": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_swiftness"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGG1pbmVjcmFmdDpsb25nX3N3aWZ0bmVzcwAAAA\u003d\u003d"
+  },
+  "9": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "10": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "11": {
+    "id": "minecraft:tnt_minecart",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEA"
+  },
+  "12": {
+    "id": "minecraft:tnt_minecart",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEA"
+  },
+  "13": {
+    "id": "minecraft:rail",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQADm1pbmVjcmFmdDpyYWlsAwAFY291bnQAAABAAA\u003d\u003d"
+  },
+  "14": {
+    "id": "minecraft:red_shulker_box",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Minecart Kit",
+        "color": "red",
+        "bold": true,
+        "italic": false
+      },
+      "minecraft:container": [
+        {
+          "slot": 0,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 1,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 2,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 3,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 4,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 5,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 6,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 7,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 8,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 9,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 10,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 11,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 12,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 13,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 14,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 15,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 16,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 17,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 18,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 19,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 20,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 21,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 22,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 23,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 24,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 25,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 26,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        }
+      ]
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpyZWRfc2h1bGtlcl9ib3gDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAVbWluZWNyYWZ0OmN1c3RvbV9uYW1lAQAGaXRhbGljAAgABHRleHQADE1pbmVjYXJ0IEtpdAEABGJvbGQBCAAFY29sb3IAA3JlZAAJABNtaW5lY3JhZnQ6Y29udGFpbmVyCgAAABsDAARzbG90AAAAAAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAEKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAACCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAAwoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAQKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAFCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAABgoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAcKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAICgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAACQoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAoKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAALCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAADAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAA0KAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAOCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAADwoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABAKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAARCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAEgoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABMKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAUCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAFQoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABYKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAXCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAGAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABkKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAaCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAAAAA\u003d\u003d"
+  },
+  "15": {
+    "id": "minecraft:red_shulker_box",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Minecart Kit",
+        "color": "red",
+        "bold": true,
+        "italic": false
+      },
+      "minecraft:container": [
+        {
+          "slot": 0,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 1,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 2,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 3,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 4,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 5,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 6,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 7,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 8,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 9,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 10,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 11,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 12,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 13,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 14,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 15,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 16,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 17,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 18,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 19,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 20,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 21,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 22,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 23,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 24,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 25,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 26,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        }
+      ]
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpyZWRfc2h1bGtlcl9ib3gDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAVbWluZWNyYWZ0OmN1c3RvbV9uYW1lAQAGaXRhbGljAAgABHRleHQADE1pbmVjYXJ0IEtpdAEABGJvbGQBCAAFY29sb3IAA3JlZAAJABNtaW5lY3JhZnQ6Y29udGFpbmVyCgAAABsDAARzbG90AAAAAAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAEKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAACCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAAwoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAQKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAFCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAABgoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAcKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAICgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAACQoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAoKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAALCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAADAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAA0KAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAOCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAADwoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABAKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAARCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAEgoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABMKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAUCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAFQoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABYKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAXCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAGAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABkKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAaCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAAAAA\u003d\u003d"
+  },
+  "16": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AF21pbmVjcmFmdDpsb25nX3N0cmVuZ3RoAAAA"
+  },
+  "17": {
+    "id": "minecraft:netherite_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:protection": 4,
+        "minecraft:unbreaking": 3
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAHG1pbmVjcmFmdDpuZXRoZXJpdGVfbGVnZ2luZ3MDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAWbWluZWNyYWZ0OmVuY2hhbnRtZW50cwMAEW1pbmVjcmFmdDptZW5kaW5nAAAAAQMAFG1pbmVjcmFmdDp1bmJyZWFraW5nAAAAAwMAFG1pbmVjcmFmdDpwcm90ZWN0aW9uAAAABAAAAA\u003d\u003d"
+  },
+  "18": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "19": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "20": {
+    "id": "minecraft:tnt_minecart",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEA"
+  },
+  "21": {
+    "id": "minecraft:tnt_minecart",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEA"
+  },
+  "22": {
+    "id": "minecraft:golden_apple",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDpnb2xkZW5fYXBwbGUDAAVjb3VudAAAAEAA"
+  },
+  "23": {
+    "id": "minecraft:red_shulker_box",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Minecart Kit",
+        "color": "red",
+        "bold": true,
+        "italic": false
+      },
+      "minecraft:container": [
+        {
+          "slot": 0,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 1,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 2,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 3,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 4,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 5,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 6,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 7,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 8,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 9,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 10,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 11,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 12,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 13,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 14,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 15,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 16,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 17,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 18,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 19,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 20,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 21,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 22,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 23,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 24,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 25,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 26,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        }
+      ]
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpyZWRfc2h1bGtlcl9ib3gDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAVbWluZWNyYWZ0OmN1c3RvbV9uYW1lAQAGaXRhbGljAAgABHRleHQADE1pbmVjYXJ0IEtpdAEABGJvbGQBCAAFY29sb3IAA3JlZAAJABNtaW5lY3JhZnQ6Y29udGFpbmVyCgAAABsDAARzbG90AAAAAAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAEKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAACCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAAwoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAQKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAFCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAABgoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAcKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAICgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAACQoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAoKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAALCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAADAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAA0KAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAOCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAADwoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABAKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAARCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAEgoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABMKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAUCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAFQoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABYKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAXCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAGAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABkKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAaCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAAAAA\u003d\u003d"
+  },
+  "24": {
+    "id": "minecraft:red_shulker_box",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Minecart Kit",
+        "color": "red",
+        "bold": true,
+        "italic": false
+      },
+      "minecraft:container": [
+        {
+          "slot": 0,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 1,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 2,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 3,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 4,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 5,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 6,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 7,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 8,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 9,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 10,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 11,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 12,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 13,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 14,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 15,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 16,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 17,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 18,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 19,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 20,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 21,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 22,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 23,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 24,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 25,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        },
+        {
+          "slot": 26,
+          "item": {
+            "id": "minecraft:tnt_minecart",
+            "count": 1
+          }
+        }
+      ]
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpyZWRfc2h1bGtlcl9ib3gDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAVbWluZWNyYWZ0OmN1c3RvbV9uYW1lAQAGaXRhbGljAAgABHRleHQADE1pbmVjYXJ0IEtpdAEABGJvbGQBCAAFY29sb3IAA3JlZAAJABNtaW5lY3JhZnQ6Y29udGFpbmVyCgAAABsDAARzbG90AAAAAAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAEKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAACCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAAwoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAQKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAFCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAABgoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAcKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAICgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAACQoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAAoKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAALCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAADAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAAA0KAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAOCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAADwoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABAKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAARCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAEgoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABMKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAUCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAFQoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABYKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAXCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAADAARzbG90AAAAGAoABGl0ZW0IAAJpZAAWbWluZWNyYWZ0OnRudF9taW5lY2FydAMABWNvdW50AAAAAQAAAwAEc2xvdAAAABkKAARpdGVtCAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAaCgAEaXRlbQgAAmlkABZtaW5lY3JhZnQ6dG50X21pbmVjYXJ0AwAFY291bnQAAAABAAAAAA\u003d\u003d"
+  },
+  "25": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AF21pbmVjcmFmdDpsb25nX3N0cmVuZ3RoAAAA"
+  },
+  "26": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_fire_resistance"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AHm1pbmVjcmFmdDpsb25nX2ZpcmVfcmVzaXN0YW5jZQAAAA\u003d\u003d"
+  },
+  "27": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "28": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "29": {
+    "id": "minecraft:tnt_minecart",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEA"
+  },
+  "30": {
+    "id": "minecraft:tnt_minecart",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp0bnRfbWluZWNhcnQDAAVjb3VudAAAAAEA"
+  },
+  "31": {
+    "id": "minecraft:golden_apple",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDpnb2xkZW5fYXBwbGUDAAVjb3VudAAAAEAA"
+  },
+  "32": {
+    "id": "minecraft:ender_pearl",
+    "count": 16,
+    "vexbot:nbt": "CgAACAACaWQAFW1pbmVjcmFmdDplbmRlcl9wZWFybAMABWNvdW50AAAAEAA\u003d"
+  },
+  "33": {
+    "id": "minecraft:ender_pearl",
+    "count": 16,
+    "vexbot:nbt": "CgAACAACaWQAFW1pbmVjcmFmdDplbmRlcl9wZWFybAMABWNvdW50AAAAEAA\u003d"
+  },
+  "34": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AF21pbmVjcmFmdDpsb25nX3N0cmVuZ3RoAAAA"
+  },
+  "35": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_fire_resistance"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AHm1pbmVjcmFmdDpsb25nX2ZpcmVfcmVzaXN0YW5jZQAAAA\u003d\u003d"
+  },
+  "36": {
+    "id": "minecraft:netherite_boots",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1,
+        "minecraft:protection": 4,
+        "minecraft:feather_falling": 4
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpuZXRoZXJpdGVfYm9vdHMDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAWbWluZWNyYWZ0OmVuY2hhbnRtZW50cwMAEW1pbmVjcmFmdDptZW5kaW5nAAAAAQMAGW1pbmVjcmFmdDpmZWF0aGVyX2ZhbGxpbmcAAAAEAwAUbWluZWNyYWZ0OnByb3RlY3Rpb24AAAAEAwAUbWluZWNyYWZ0OnVuYnJlYWtpbmcAAAADAAAA"
+  },
+  "37": {
+    "id": "minecraft:netherite_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:blast_protection": 4,
+        "minecraft:unbreaking": 3
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAHG1pbmVjcmFmdDpuZXRoZXJpdGVfbGVnZ2luZ3MDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAWbWluZWNyYWZ0OmVuY2hhbnRtZW50cwMAEW1pbmVjcmFmdDptZW5kaW5nAAAAAQMAGm1pbmVjcmFmdDpibGFzdF9wcm90ZWN0aW9uAAAABAMAFG1pbmVjcmFmdDp1bmJyZWFraW5nAAAAAwAAAA\u003d\u003d"
+  },
+  "38": {
+    "id": "minecraft:netherite_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:protection": 4,
+        "minecraft:unbreaking": 3
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAHm1pbmVjcmFmdDpuZXRoZXJpdGVfY2hlc3RwbGF0ZQMABWNvdW50AAAAAQoACmNvbXBvbmVudHMKABZtaW5lY3JhZnQ6ZW5jaGFudG1lbnRzAwARbWluZWNyYWZ0Om1lbmRpbmcAAAABAwAUbWluZWNyYWZ0OnVuYnJlYWtpbmcAAAADAwAUbWluZWNyYWZ0OnByb3RlY3Rpb24AAAAEAAAA"
+  },
+  "39": {
+    "id": "minecraft:netherite_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:protection": 4,
+        "minecraft:unbreaking": 3
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDpuZXRoZXJpdGVfaGVsbWV0AwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAFm1pbmVjcmFmdDplbmNoYW50bWVudHMDABFtaW5lY3JhZnQ6bWVuZGluZwAAAAEDABRtaW5lY3JhZnQ6dW5icmVha2luZwAAAAMDABRtaW5lY3JhZnQ6cHJvdGVjdGlvbgAAAAQAAAA\u003d"
+  }
+}

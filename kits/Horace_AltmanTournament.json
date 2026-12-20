@@ -1,0 +1,57 @@
+{
+  "0": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:unbreaking": 3
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAFG1pbmVjcmFmdDppcm9uX3N3b3JkAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAFm1pbmVjcmFmdDplbmNoYW50bWVudHMDABRtaW5lY3JhZnQ6dW5icmVha2luZwAAAAMAAAA\u003d"
+  },
+  "1": {
+    "id": "minecraft:cooked_beef",
+    "count": 35,
+    "vexbot:nbt": "CgAACAACaWQAFW1pbmVjcmFmdDpjb29rZWRfYmVlZgMABWNvdW50AAAAIwA\u003d"
+  },
+  "2": {
+    "id": "minecraft:shield",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAEG1pbmVjcmFmdDpzaGllbGQDAAVjb3VudAAAAAEA"
+  },
+  "3": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "4": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "36": {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpsZWF0aGVyX2Jvb3RzAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "37": {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDpsZWF0aGVyX2xlZ2dpbmdzAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "38": {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAHG1pbmVjcmFmdDpsZWF0aGVyX2NoZXN0cGxhdGUDAAVjb3VudAAAAAEA"
+  },
+  "39": {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGG1pbmVjcmFmdDpsZWF0aGVyX2hlbG1ldAMABWNvdW50AAAAAQA\u003d"
+  },
+  "40": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  }
+}

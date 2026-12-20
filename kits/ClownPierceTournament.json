@@ -1,0 +1,674 @@
+{
+  "0": {
+    "id": "minecraft:netherite_axe",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:sharpness": 4,
+        "minecraft:unbreaking": 3
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpuZXRoZXJpdGVfYXhlAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAFm1pbmVjcmFmdDplbmNoYW50bWVudHMDABFtaW5lY3JhZnQ6bWVuZGluZwAAAAEDABNtaW5lY3JhZnQ6c2hhcnBuZXNzAAAABAMAFG1pbmVjcmFmdDp1bmJyZWFraW5nAAAAAwAAAA\u003d\u003d"
+  },
+  "1": {
+    "id": "minecraft:netherite_sword",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:sharpness": 5,
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1,
+        "minecraft:knockback": 1,
+        "minecraft:fire_aspect": 2
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpuZXRoZXJpdGVfc3dvcmQDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAWbWluZWNyYWZ0OmVuY2hhbnRtZW50cwMAEW1pbmVjcmFmdDptZW5kaW5nAAAAAQMAFW1pbmVjcmFmdDpmaXJlX2FzcGVjdAAAAAIDABNtaW5lY3JhZnQ6c2hhcnBuZXNzAAAABQMAFG1pbmVjcmFmdDp1bmJyZWFraW5nAAAAAwMAE21pbmVjcmFmdDprbm9ja2JhY2sAAAABAAAA"
+  },
+  "2": {
+    "id": "minecraft:ender_pearl",
+    "count": 16,
+    "vexbot:nbt": "CgAACAACaWQAFW1pbmVjcmFmdDplbmRlcl9wZWFybAMABWNvdW50AAAAEAA\u003d"
+  },
+  "3": {
+    "id": "minecraft:wind_charge",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAFW1pbmVjcmFmdDp3aW5kX2NoYXJnZQMABWNvdW50AAAAQAA\u003d"
+  },
+  "4": {
+    "id": "minecraft:mace",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1,
+        "minecraft:density": 5,
+        "minecraft:wind_burst": 1,
+        "minecraft:fire_aspect": 2
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQADm1pbmVjcmFmdDptYWNlAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAFm1pbmVjcmFmdDplbmNoYW50bWVudHMDABFtaW5lY3JhZnQ6bWVuZGluZwAAAAEDABVtaW5lY3JhZnQ6ZmlyZV9hc3BlY3QAAAACAwARbWluZWNyYWZ0OmRlbnNpdHkAAAAFAwAUbWluZWNyYWZ0OndpbmRfYnVyc3QAAAABAwAUbWluZWNyYWZ0OnVuYnJlYWtpbmcAAAADAAAA"
+  },
+  "5": {
+    "id": "minecraft:elytra",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:unbreaking": 3
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAEG1pbmVjcmFmdDplbHl0cmEDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAWbWluZWNyYWZ0OmVuY2hhbnRtZW50cwMAEW1pbmVjcmFmdDptZW5kaW5nAAAAAQMAFG1pbmVjcmFmdDp1bmJyZWFraW5nAAAAAwAAAA\u003d\u003d"
+  },
+  "6": {
+    "id": "minecraft:golden_apple",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDpnb2xkZW5fYXBwbGUDAAVjb3VudAAAAEAA"
+  },
+  "7": {
+    "id": "minecraft:firework_rocket",
+    "count": 64,
+    "components": {
+      "minecraft:fireworks": {
+        "flight_duration": 3
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpmaXJld29ya19yb2NrZXQDAAVjb3VudAAAAEAKAApjb21wb25lbnRzCgATbWluZWNyYWZ0OmZpcmV3b3JrcwEAD2ZsaWdodF9kdXJhdGlvbgMAAAA\u003d"
+  },
+  "8": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "9": {
+    "id": "minecraft:red_shulker_box",
+    "count": 1,
+    "components": {
+      "minecraft:container": [
+        {
+          "slot": 0,
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 64
+          }
+        },
+        {
+          "slot": 1,
+          "item": {
+            "id": "minecraft:totem_of_undying",
+            "count": 1
+          }
+        },
+        {
+          "slot": 2,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:strong_strength"
+              }
+            }
+          }
+        },
+        {
+          "slot": 3,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:strong_strength"
+              }
+            }
+          }
+        },
+        {
+          "slot": 4,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:strong_strength"
+              }
+            }
+          }
+        },
+        {
+          "slot": 5,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:long_swiftness"
+              }
+            }
+          }
+        },
+        {
+          "slot": 6,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:long_swiftness"
+              }
+            }
+          }
+        },
+        {
+          "slot": 7,
+          "item": {
+            "id": "minecraft:ender_pearl",
+            "count": 16
+          }
+        },
+        {
+          "slot": 8,
+          "item": {
+            "id": "minecraft:ender_pearl",
+            "count": 16
+          }
+        },
+        {
+          "slot": 9,
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 64
+          }
+        },
+        {
+          "slot": 10,
+          "item": {
+            "id": "minecraft:totem_of_undying",
+            "count": 1
+          }
+        },
+        {
+          "slot": 11,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:strong_strength"
+              }
+            }
+          }
+        },
+        {
+          "slot": 12,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:strong_strength"
+              }
+            }
+          }
+        },
+        {
+          "slot": 13,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:strong_strength"
+              }
+            }
+          }
+        },
+        {
+          "slot": 14,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:long_fire_resistance"
+              }
+            }
+          }
+        },
+        {
+          "slot": 15,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:long_swiftness"
+              }
+            }
+          }
+        },
+        {
+          "slot": 16,
+          "item": {
+            "id": "minecraft:breeze_rod",
+            "count": 32
+          }
+        },
+        {
+          "slot": 17,
+          "item": {
+            "id": "minecraft:firework_rocket",
+            "count": 64,
+            "components": {
+              "minecraft:fireworks": {
+                "flight_duration": 3
+              }
+            }
+          }
+        },
+        {
+          "slot": 18,
+          "item": {
+            "id": "minecraft:experience_bottle",
+            "count": 64
+          }
+        },
+        {
+          "slot": 19,
+          "item": {
+            "id": "minecraft:totem_of_undying",
+            "count": 1
+          }
+        },
+        {
+          "slot": 20,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:strong_strength"
+              }
+            }
+          }
+        },
+        {
+          "slot": 21,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:strong_strength"
+              }
+            }
+          }
+        },
+        {
+          "slot": 22,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:strong_strength"
+              }
+            }
+          }
+        },
+        {
+          "slot": 23,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:long_fire_resistance"
+              }
+            }
+          }
+        },
+        {
+          "slot": 24,
+          "item": {
+            "id": "minecraft:splash_potion",
+            "count": 1,
+            "components": {
+              "minecraft:potion_contents": {
+                "potion": "minecraft:long_fire_resistance"
+              }
+            }
+          }
+        },
+        {
+          "slot": 25,
+          "item": {
+            "id": "minecraft:firework_rocket",
+            "count": 64,
+            "components": {
+              "minecraft:fireworks": {
+                "flight_duration": 3
+              }
+            }
+          }
+        },
+        {
+          "slot": 26,
+          "item": {
+            "id": "minecraft:firework_rocket",
+            "count": 64,
+            "components": {
+              "minecraft:fireworks": {
+                "flight_duration": 3
+              }
+            }
+          }
+        }
+      ]
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpyZWRfc2h1bGtlcl9ib3gDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCQATbWluZWNyYWZ0OmNvbnRhaW5lcgoAAAAbAwAEc2xvdAAAAAAKAARpdGVtCAACaWQAG21pbmVjcmFmdDpleHBlcmllbmNlX2JvdHRsZQMABWNvdW50AAAAQAAAAwAEc2xvdAAAAAEKAARpdGVtCAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAAADAARzbG90AAAAAgoABGl0ZW0IAAJpZAAXbWluZWNyYWZ0OnNwbGFzaF9wb3Rpb24DAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAZbWluZWNyYWZ0OnBvdGlvbl9jb250ZW50cwgABnBvdGlvbgAZbWluZWNyYWZ0OnN0cm9uZ19zdHJlbmd0aAAAAAADAARzbG90AAAAAwoABGl0ZW0IAAJpZAAXbWluZWNyYWZ0OnNwbGFzaF9wb3Rpb24DAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAZbWluZWNyYWZ0OnBvdGlvbl9jb250ZW50cwgABnBvdGlvbgAZbWluZWNyYWZ0OnN0cm9uZ19zdHJlbmd0aAAAAAADAARzbG90AAAABAoABGl0ZW0IAAJpZAAXbWluZWNyYWZ0OnNwbGFzaF9wb3Rpb24DAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAZbWluZWNyYWZ0OnBvdGlvbl9jb250ZW50cwgABnBvdGlvbgAZbWluZWNyYWZ0OnN0cm9uZ19zdHJlbmd0aAAAAAADAARzbG90AAAABQoABGl0ZW0IAAJpZAAXbWluZWNyYWZ0OnNwbGFzaF9wb3Rpb24DAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAZbWluZWNyYWZ0OnBvdGlvbl9jb250ZW50cwgABnBvdGlvbgAYbWluZWNyYWZ0Omxvbmdfc3dpZnRuZXNzAAAAAAMABHNsb3QAAAAGCgAEaXRlbQgAAmlkABdtaW5lY3JhZnQ6c3BsYXNoX3BvdGlvbgMABWNvdW50AAAAAQoACmNvbXBvbmVudHMKABltaW5lY3JhZnQ6cG90aW9uX2NvbnRlbnRzCAAGcG90aW9uABhtaW5lY3JhZnQ6bG9uZ19zd2lmdG5lc3MAAAAAAwAEc2xvdAAAAAcKAARpdGVtCAACaWQAFW1pbmVjcmFmdDplbmRlcl9wZWFybAMABWNvdW50AAAAEAAAAwAEc2xvdAAAAAgKAARpdGVtCAACaWQAFW1pbmVjcmFmdDplbmRlcl9wZWFybAMABWNvdW50AAAAEAAAAwAEc2xvdAAAAAkKAARpdGVtCAACaWQAG21pbmVjcmFmdDpleHBlcmllbmNlX2JvdHRsZQMABWNvdW50AAAAQAAAAwAEc2xvdAAAAAoKAARpdGVtCAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAAADAARzbG90AAAACwoABGl0ZW0IAAJpZAAXbWluZWNyYWZ0OnNwbGFzaF9wb3Rpb24DAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAZbWluZWNyYWZ0OnBvdGlvbl9jb250ZW50cwgABnBvdGlvbgAZbWluZWNyYWZ0OnN0cm9uZ19zdHJlbmd0aAAAAAADAARzbG90AAAADAoABGl0ZW0IAAJpZAAXbWluZWNyYWZ0OnNwbGFzaF9wb3Rpb24DAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAZbWluZWNyYWZ0OnBvdGlvbl9jb250ZW50cwgABnBvdGlvbgAZbWluZWNyYWZ0OnN0cm9uZ19zdHJlbmd0aAAAAAADAARzbG90AAAADQoABGl0ZW0IAAJpZAAXbWluZWNyYWZ0OnNwbGFzaF9wb3Rpb24DAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAZbWluZWNyYWZ0OnBvdGlvbl9jb250ZW50cwgABnBvdGlvbgAZbWluZWNyYWZ0OnN0cm9uZ19zdHJlbmd0aAAAAAADAARzbG90AAAADgoABGl0ZW0IAAJpZAAXbWluZWNyYWZ0OnNwbGFzaF9wb3Rpb24DAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAZbWluZWNyYWZ0OnBvdGlvbl9jb250ZW50cwgABnBvdGlvbgAebWluZWNyYWZ0OmxvbmdfZmlyZV9yZXNpc3RhbmNlAAAAAAMABHNsb3QAAAAPCgAEaXRlbQgAAmlkABdtaW5lY3JhZnQ6c3BsYXNoX3BvdGlvbgMABWNvdW50AAAAAQoACmNvbXBvbmVudHMKABltaW5lY3JhZnQ6cG90aW9uX2NvbnRlbnRzCAAGcG90aW9uABhtaW5lY3JhZnQ6bG9uZ19zd2lmdG5lc3MAAAAAAwAEc2xvdAAAABAKAARpdGVtCAACaWQAFG1pbmVjcmFmdDpicmVlemVfcm9kAwAFY291bnQAAAAgAAADAARzbG90AAAAEQoABGl0ZW0IAAJpZAAZbWluZWNyYWZ0OmZpcmV3b3JrX3JvY2tldAMABWNvdW50AAAAQAoACmNvbXBvbmVudHMKABNtaW5lY3JhZnQ6ZmlyZXdvcmtzAQAPZmxpZ2h0X2R1cmF0aW9uAwAAAAADAARzbG90AAAAEgoABGl0ZW0IAAJpZAAbbWluZWNyYWZ0OmV4cGVyaWVuY2VfYm90dGxlAwAFY291bnQAAABAAAADAARzbG90AAAAEwoABGl0ZW0IAAJpZAAabWluZWNyYWZ0OnRvdGVtX29mX3VuZHlpbmcDAAVjb3VudAAAAAEAAAMABHNsb3QAAAAUCgAEaXRlbQgAAmlkABdtaW5lY3JhZnQ6c3BsYXNoX3BvdGlvbgMABWNvdW50AAAAAQoACmNvbXBvbmVudHMKABltaW5lY3JhZnQ6cG90aW9uX2NvbnRlbnRzCAAGcG90aW9uABltaW5lY3JhZnQ6c3Ryb25nX3N0cmVuZ3RoAAAAAAMABHNsb3QAAAAVCgAEaXRlbQgAAmlkABdtaW5lY3JhZnQ6c3BsYXNoX3BvdGlvbgMABWNvdW50AAAAAQoACmNvbXBvbmVudHMKABltaW5lY3JhZnQ6cG90aW9uX2NvbnRlbnRzCAAGcG90aW9uABltaW5lY3JhZnQ6c3Ryb25nX3N0cmVuZ3RoAAAAAAMABHNsb3QAAAAWCgAEaXRlbQgAAmlkABdtaW5lY3JhZnQ6c3BsYXNoX3BvdGlvbgMABWNvdW50AAAAAQoACmNvbXBvbmVudHMKABltaW5lY3JhZnQ6cG90aW9uX2NvbnRlbnRzCAAGcG90aW9uABltaW5lY3JhZnQ6c3Ryb25nX3N0cmVuZ3RoAAAAAAMABHNsb3QAAAAXCgAEaXRlbQgAAmlkABdtaW5lY3JhZnQ6c3BsYXNoX3BvdGlvbgMABWNvdW50AAAAAQoACmNvbXBvbmVudHMKABltaW5lY3JhZnQ6cG90aW9uX2NvbnRlbnRzCAAGcG90aW9uAB5taW5lY3JhZnQ6bG9uZ19maXJlX3Jlc2lzdGFuY2UAAAAAAwAEc2xvdAAAABgKAARpdGVtCAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AHm1pbmVjcmFmdDpsb25nX2ZpcmVfcmVzaXN0YW5jZQAAAAADAARzbG90AAAAGQoABGl0ZW0IAAJpZAAZbWluZWNyYWZ0OmZpcmV3b3JrX3JvY2tldAMABWNvdW50AAAAQAoACmNvbXBvbmVudHMKABNtaW5lY3JhZnQ6ZmlyZXdvcmtzAQAPZmxpZ2h0X2R1cmF0aW9uAwAAAAADAARzbG90AAAAGgoABGl0ZW0IAAJpZAAZbWluZWNyYWZ0OmZpcmV3b3JrX3JvY2tldAMABWNvdW50AAAAQAoACmNvbXBvbmVudHMKABNtaW5lY3JhZnQ6ZmlyZXdvcmtzAQAPZmxpZ2h0X2R1cmF0aW9uAwAAAAAAAA\u003d\u003d"
+  },
+  "10": {
+    "id": "minecraft:experience_bottle",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAG21pbmVjcmFmdDpleHBlcmllbmNlX2JvdHRsZQMABWNvdW50AAAAQAA\u003d"
+  },
+  "11": {
+    "id": "minecraft:experience_bottle",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAG21pbmVjcmFmdDpleHBlcmllbmNlX2JvdHRsZQMABWNvdW50AAAAQAA\u003d"
+  },
+  "12": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGW1pbmVjcmFmdDpzdHJvbmdfc3RyZW5ndGgAAAA\u003d"
+  },
+  "13": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGW1pbmVjcmFmdDpzdHJvbmdfc3RyZW5ndGgAAAA\u003d"
+  },
+  "14": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGW1pbmVjcmFmdDpzdHJvbmdfc3RyZW5ndGgAAAA\u003d"
+  },
+  "15": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "16": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_swiftness"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGG1pbmVjcmFmdDpsb25nX3N3aWZ0bmVzcwAAAA\u003d\u003d"
+  },
+  "17": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_fire_resistance"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AHm1pbmVjcmFmdDpsb25nX2ZpcmVfcmVzaXN0YW5jZQAAAA\u003d\u003d"
+  },
+  "18": {
+    "id": "minecraft:netherite_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:silk_touch": 1,
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1,
+        "minecraft:efficiency": 5
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAG21pbmVjcmFmdDpuZXRoZXJpdGVfcGlja2F4ZQMABWNvdW50AAAAAQoACmNvbXBvbmVudHMKABZtaW5lY3JhZnQ6ZW5jaGFudG1lbnRzAwARbWluZWNyYWZ0Om1lbmRpbmcAAAABAwAUbWluZWNyYWZ0OmVmZmljaWVuY3kAAAAFAwAUbWluZWNyYWZ0OnNpbGtfdG91Y2gAAAABAwAUbWluZWNyYWZ0OnVuYnJlYWtpbmcAAAADAAAA"
+  },
+  "19": {
+    "id": "minecraft:cobweb",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAEG1pbmVjcmFmdDpjb2J3ZWIDAAVjb3VudAAAAEAA"
+  },
+  "20": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGW1pbmVjcmFmdDpzdHJvbmdfc3RyZW5ndGgAAAA\u003d"
+  },
+  "21": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGW1pbmVjcmFmdDpzdHJvbmdfc3RyZW5ndGgAAAA\u003d"
+  },
+  "22": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGW1pbmVjcmFmdDpzdHJvbmdfc3RyZW5ndGgAAAA\u003d"
+  },
+  "23": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGW1pbmVjcmFmdDpzdHJvbmdfc3RyZW5ndGgAAAA\u003d"
+  },
+  "24": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDp0b3RlbV9vZl91bmR5aW5nAwAFY291bnQAAAABAA\u003d\u003d"
+  },
+  "25": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_swiftness"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGG1pbmVjcmFmdDpsb25nX3N3aWZ0bmVzcwAAAA\u003d\u003d"
+  },
+  "26": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_fire_resistance"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AHm1pbmVjcmFmdDpsb25nX2ZpcmVfcmVzaXN0YW5jZQAAAA\u003d\u003d"
+  },
+  "27": {
+    "id": "minecraft:breeze_rod",
+    "count": 32,
+    "vexbot:nbt": "CgAACAACaWQAFG1pbmVjcmFmdDpicmVlemVfcm9kAwAFY291bnQAAAAgAA\u003d\u003d"
+  },
+  "28": {
+    "id": "minecraft:cobweb",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAEG1pbmVjcmFmdDpjb2J3ZWIDAAVjb3VudAAAAEAA"
+  },
+  "29": {
+    "id": "minecraft:ender_pearl",
+    "count": 16,
+    "vexbot:nbt": "CgAACAACaWQAFW1pbmVjcmFmdDplbmRlcl9wZWFybAMABWNvdW50AAAAEAA\u003d"
+  },
+  "30": {
+    "id": "minecraft:oak_log",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAEW1pbmVjcmFmdDpvYWtfbG9nAwAFY291bnQAAABAAA\u003d\u003d"
+  },
+  "31": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:strong_strength"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGW1pbmVjcmFmdDpzdHJvbmdfc3RyZW5ndGgAAAA\u003d"
+  },
+  "32": {
+    "id": "minecraft:water_bucket",
+    "count": 1,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDp3YXRlcl9idWNrZXQDAAVjb3VudAAAAAEA"
+  },
+  "33": {
+    "id": "minecraft:golden_apple",
+    "count": 64,
+    "vexbot:nbt": "CgAACAACaWQAFm1pbmVjcmFmdDpnb2xkZW5fYXBwbGUDAAVjb3VudAAAAEAA"
+  },
+  "34": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_swiftness"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AGG1pbmVjcmFmdDpsb25nX3N3aWZ0bmVzcwAAAA\u003d\u003d"
+  },
+  "35": {
+    "id": "minecraft:splash_potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_fire_resistance"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAF21pbmVjcmFmdDpzcGxhc2hfcG90aW9uAwAFY291bnQAAAABCgAKY29tcG9uZW50cwoAGW1pbmVjcmFmdDpwb3Rpb25fY29udGVudHMIAAZwb3Rpb24AHm1pbmVjcmFmdDpsb25nX2ZpcmVfcmVzaXN0YW5jZQAAAA\u003d\u003d"
+  },
+  "36": {
+    "id": "minecraft:netherite_boots",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1,
+        "minecraft:protection": 4,
+        "minecraft:feather_falling": 4
+      },
+      "minecraft:trim": {
+        "material": "minecraft:redstone",
+        "pattern": "minecraft:flow"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAGW1pbmVjcmFmdDpuZXRoZXJpdGVfYm9vdHMDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAObWluZWNyYWZ0OnRyaW0IAAhtYXRlcmlhbAASbWluZWNyYWZ0OnJlZHN0b25lCAAHcGF0dGVybgAObWluZWNyYWZ0OmZsb3cACgAWbWluZWNyYWZ0OmVuY2hhbnRtZW50cwMAEW1pbmVjcmFmdDptZW5kaW5nAAAAAQMAGW1pbmVjcmFmdDpmZWF0aGVyX2ZhbGxpbmcAAAAEAwAUbWluZWNyYWZ0OnByb3RlY3Rpb24AAAAEAwAUbWluZWNyYWZ0OnVuYnJlYWtpbmcAAAADAAAA"
+  },
+  "37": {
+    "id": "minecraft:netherite_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:protection": 4,
+        "minecraft:unbreaking": 3
+      },
+      "minecraft:trim": {
+        "material": "minecraft:redstone",
+        "pattern": "minecraft:silence"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAHG1pbmVjcmFmdDpuZXRoZXJpdGVfbGVnZ2luZ3MDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCgAObWluZWNyYWZ0OnRyaW0IAAhtYXRlcmlhbAASbWluZWNyYWZ0OnJlZHN0b25lCAAHcGF0dGVybgARbWluZWNyYWZ0OnNpbGVuY2UACgAWbWluZWNyYWZ0OmVuY2hhbnRtZW50cwMAEW1pbmVjcmFmdDptZW5kaW5nAAAAAQMAFG1pbmVjcmFmdDp1bmJyZWFraW5nAAAAAwMAFG1pbmVjcmFmdDpwcm90ZWN0aW9uAAAABAAAAA\u003d\u003d"
+  },
+  "38": {
+    "id": "minecraft:netherite_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:protection": 4,
+        "minecraft:unbreaking": 3
+      },
+      "minecraft:trim": {
+        "material": "minecraft:redstone",
+        "pattern": "minecraft:silence"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAHm1pbmVjcmFmdDpuZXRoZXJpdGVfY2hlc3RwbGF0ZQMABWNvdW50AAAAAQoACmNvbXBvbmVudHMKAA5taW5lY3JhZnQ6dHJpbQgACG1hdGVyaWFsABJtaW5lY3JhZnQ6cmVkc3RvbmUIAAdwYXR0ZXJuABFtaW5lY3JhZnQ6c2lsZW5jZQAKABZtaW5lY3JhZnQ6ZW5jaGFudG1lbnRzAwARbWluZWNyYWZ0Om1lbmRpbmcAAAABAwAUbWluZWNyYWZ0OnVuYnJlYWtpbmcAAAADAwAUbWluZWNyYWZ0OnByb3RlY3Rpb24AAAAEAAAA"
+  },
+  "39": {
+    "id": "minecraft:netherite_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:protection": 4,
+        "minecraft:unbreaking": 3
+      },
+      "minecraft:trim": {
+        "material": "minecraft:redstone",
+        "pattern": "minecraft:flow"
+      }
+    },
+    "vexbot:nbt": "CgAACAACaWQAGm1pbmVjcmFmdDpuZXRoZXJpdGVfaGVsbWV0AwAFY291bnQAAAABCgAKY29tcG9uZW50cwoADm1pbmVjcmFmdDp0cmltCAAIbWF0ZXJpYWwAEm1pbmVjcmFmdDpyZWRzdG9uZQgAB3BhdHRlcm4ADm1pbmVjcmFmdDpmbG93AAoAFm1pbmVjcmFmdDplbmNoYW50bWVudHMDABFtaW5lY3JhZnQ6bWVuZGluZwAAAAEDABRtaW5lY3JhZnQ6dW5icmVha2luZwAAAAMDABRtaW5lY3JhZnQ6cHJvdGVjdGlvbgAAAAQAAAA\u003d"
+  },
+  "40": {
+    "id": "minecraft:shield",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:mending": 1,
+        "minecraft:unbreaking": 3
+      },
+      "minecraft:banner_patterns": [
+        {
+          "pattern": "minecraft:half_horizontal",
+          "color": "white"
+        },
+        {
+          "pattern": "minecraft:half_horizontal_bottom",
+          "color": "white"
+        },
+        {
+          "pattern": "minecraft:rhombus",
+          "color": "black"
+        },
+        {
+          "pattern": "minecraft:stripe_center",
+          "color": "white"
+        }
+      ],
+      "minecraft:base_color": "black"
+    },
+    "vexbot:nbt": "CgAACAACaWQAEG1pbmVjcmFmdDpzaGllbGQDAAVjb3VudAAAAAEKAApjb21wb25lbnRzCAAUbWluZWNyYWZ0OmJhc2VfY29sb3IABWJsYWNrCQAZbWluZWNyYWZ0OmJhbm5lcl9wYXR0ZXJucwoAAAAECAAFY29sb3IABXdoaXRlCAAHcGF0dGVybgAZbWluZWNyYWZ0OmhhbGZfaG9yaXpvbnRhbAAIAAVjb2xvcgAFd2hpdGUIAAdwYXR0ZXJuACBtaW5lY3JhZnQ6aGFsZl9ob3Jpem9udGFsX2JvdHRvbQAIAAVjb2xvcgAFYmxhY2sIAAdwYXR0ZXJuABFtaW5lY3JhZnQ6cmhvbWJ1cwAIAAVjb2xvcgAFd2hpdGUIAAdwYXR0ZXJuABdtaW5lY3JhZnQ6c3RyaXBlX2NlbnRlcgAKABZtaW5lY3JhZnQ6ZW5jaGFudG1lbnRzAwARbWluZWNyYWZ0Om1lbmRpbmcAAAABAwAUbWluZWNyYWZ0OnVuYnJlYWtpbmcAAAADAAAA"
+  }
+}
