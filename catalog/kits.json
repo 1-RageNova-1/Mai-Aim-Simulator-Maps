@@ -7,7 +7,8 @@
       "description": "Tournament PvP kit for ClownPierce.",
       "fileName": "ClownPierceTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/ClownPierceTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "conexiontournament",
@@ -15,7 +16,8 @@
       "description": "Tournament PvP kit for Conexion.",
       "fileName": "ConexionTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/ConexionTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "eggchantournament",
@@ -23,7 +25,8 @@
       "description": "Tournament PvP kit for Eggchan.",
       "fileName": "Eggchantournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/Eggchantournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "flamefragstournament",
@@ -31,7 +34,8 @@
       "description": "Tournament PvP kit for FlameFrags.",
       "fileName": "FlameFragsTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/FlameFragsTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "fymadatournament",
@@ -39,7 +43,8 @@
       "description": "Tournament PvP kit for Fymada.",
       "fileName": "FymadaTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/FymadaTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "horace-altmantournament",
@@ -47,7 +52,8 @@
       "description": "Tournament PvP kit for Horace Altman.",
       "fileName": "Horace_AltmanTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/Horace_AltmanTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "itzrealmetournament",
@@ -55,7 +61,8 @@
       "description": "Tournament PvP kit for ItzRealMe.",
       "fileName": "ItzRealMeTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/ItzRealMeTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "jadenmantournament",
@@ -63,7 +70,8 @@
       "description": "Tournament PvP kit for JadenMan.",
       "fileName": "JadenManTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/JadenManTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "jumperwhotournament",
@@ -71,7 +79,8 @@
       "description": "Tournament PvP kit for JumperWho.",
       "fileName": "JumperWhoTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/JumperWhoTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "maicka-tournament",
@@ -79,7 +88,8 @@
       "description": "Tournament PvP kit for Maicka.",
       "fileName": "Maicka_Tournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/Maicka_Tournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "manepeartournament",
@@ -87,7 +97,8 @@
       "description": "Tournament PvP kit for ManePear.",
       "fileName": "ManePearTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/ManePearTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "mapicctournament",
@@ -95,7 +106,8 @@
       "description": "Tournament PvP kit for Mapicc.",
       "fileName": "MapiccTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/MapiccTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "parrottournament",
@@ -103,7 +115,8 @@
       "description": "Tournament PvP kit for Parrot.",
       "fileName": "ParrotTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/ParrotTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "princezamtournament",
@@ -111,7 +124,8 @@
       "description": "Tournament PvP kit for PrinceZam.",
       "fileName": "PrinceZamTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/PrinceZamTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "spoketournament",
@@ -119,7 +133,8 @@
       "description": "Tournament PvP kit for Spoke.",
       "fileName": "SpokeTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/SpokeTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "swighttournament",
@@ -127,7 +142,8 @@
       "description": "Tournament PvP kit for Swight.",
       "fileName": "SwightTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/SwightTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "theobaldthebirdtournament",
@@ -135,7 +151,8 @@
       "description": "Tournament PvP kit for TheoBaldTheBird.",
       "fileName": "TheoBaldTheBirdTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/TheoBaldTheBirdTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "wemmbutournament",
@@ -143,7 +160,8 @@
       "description": "Tournament PvP kit for Wemmbu.",
       "fileName": "WemmbuTournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/WemmbuTournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     },
     {
       "id": "wyll-tournament",
@@ -151,7 +169,8 @@
       "description": "Tournament PvP kit for WyLL.",
       "fileName": "WyLL_Tournament.json",
       "downloadUrl": "https://raw.githubusercontent.com/1-RageNova-1/Mai-Aim-Simulator-Maps/main/kits/WyLL_Tournament.json",
-      "version": "1.0"
+      "version": "1.0",
+      "mapId": "unstable-smp-tournament"
     }
   ]
 }
