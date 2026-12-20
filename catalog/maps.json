@@ -1,4 +1,13 @@
 {
   "schemaVersion": 1,
-  "maps": []
+  "maps": [
+    {
+      "id": "unstable-smp-tournament",
+      "name": "Unstable SMP Tournament",
+      "description": "Unstable SMP Tournament map",
+      "fileName": "UnstableSMPTournament.zip",
+      "downloadUrl": "https://github.com/1-RageNova-1/Mai-Aim-Simulator-Maps/releases/download/v1.0/UnstableSMPTournament.zip",
+      "version": "1.0"
+    }
+  ]
 }
