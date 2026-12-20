@@ -33,15 +33,20 @@ The mod JAR will be in `build/libs/`.
 
 ## Add your own maps
 
-Edit `catalog/maps.json`. Each entry has this shape:
+Edit `catalog/maps.json`. Add one object inside the top-level `maps` array for each world:
 
 ```json
 {
-  "id": "my-map",
-  "name": "My Map",
-  "description": "A short description shown in the importer.",
-  "fileName": "my-map.zip",
-  "downloadUrl": "https://example.com/my-map.zip"
+  "schemaVersion": 1,
+  "maps": [
+    {
+      "id": "my-map",
+      "name": "My Map",
+      "description": "A short description shown in the importer.",
+      "fileName": "my-map.zip",
+      "downloadUrl": "https://example.com/my-map.zip"
+    }
+  ]
 }
 ```
 
